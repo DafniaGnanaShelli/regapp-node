@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: regapp-node-service
+spec:
+  type: ClusterIP
+  selector:
+    app: regapp-node
+  ports:
+    - port: 8082
+      targetPort: 8082
